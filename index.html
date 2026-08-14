@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crayolitas - Apoyo Escolar Personalizado para Niños</title>
+    <meta name="description" content="Centro de apoyo escolar especializado en preescolar y primaria. Ofrecemos clases personalizadas, terapia del lenguaje y talleres recreativos en Guadalupe, NL.">
+    <meta property="og:title" content="Crayolitas - Apoyo Escolar Personalizado para Niños">
+    <meta property="og:description" content="Centro de apoyo escolar especializado en preescolar y primaria. Ofrecemos clases personalizadas, terapia del lenguaje y talleres recreativos en Guadalupe, NL.">
+    <meta property="og:image:alt" content="Imagen de preview del centro educativo Crayolitas">
+    <meta name="twitter:title" content="Crayolitas - Apoyo Escolar Personalizado para Niños">
+    <meta name="twitter:description" content="Centro de apoyo escolar especializado en preescolar y primaria. Ofrecemos clases personalizadas, terapia del lenguaje y talleres recreativos en Guadalupe, NL.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#f59e0b',
+                        accent: '#ef4444',
+                        success: '#10b981'
+                    },
+                    fontFamily: {
+                        'handlee': ['Handlee', 'cursive'],
+                        'inter': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Handlee:wght@400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-inter text-gray-800 overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="bg-white/95 backdrop-blur-md shadow-lg fixed top-0 w-full z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-3">
+                <!-- Logo and Brand -->
+                <div class="flex items-center space-x-3">
+                    <div class="relative">
+                        <img src="img/logoaec.jpg" alt="Crayolitas Logo" class="h-14 w-14 rounded-full shadow-md border-2 border-primary/20">
+                        <div class="absolute -top-1 -right-1 w-4 h-4 bg-secondary rounded-full animate-pulse"></div>
+                    </div>
+                    <div>
+                        <h1 class="font-handlee text-2xl font-bold text-primary">Crayolitas</h1>
+                        <p class="text-xs text-gray-500 font-medium">Apoyo Escolar</p>
+                    </div>
+                </div>
+
+                <!-- Social Links - Mobile -->
+                <div class="flex md:hidden space-x-2">
+                    <a href="https://www.facebook.com/people/AE-crayolitas/61564435000122/" class="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                        <i class="fab fa-facebook-f text-xs"></i>
+                    </a>
+                    <a href="https://www.instagram.com/apoyoescolar_crayolitas" class="w-8 h-8 bg-pink-600 text-white rounded-full flex items-center justify-center hover:bg-pink-700 transition-colors">
+                        <i class="fab fa-instagram text-xs"></i>
+                    </a>
+                    <a href="https://wa.me/528110102514" class="w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center hover:bg-green-700 transition-colors">
+                        <i class="fab fa-whatsapp text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <nav class="flex space-x-6">
+                        <a href="#inicio" class="nav-link font-handlee text-primary font-medium">Inicio</a>
+                        <a href="#servicios" class="nav-link font-handlee text-gray-600 hover:text-primary">Servicios</a>
+                        <a href="#nosotros" class="nav-link font-handlee text-gray-600 hover:text-primary">Nosotros</a>
+                        <a href="#testimonios" class="nav-link font-handlee text-gray-600 hover:text-primary">Testimonios</a>
+                        <a href="#contacto" class="nav-link font-handlee text-gray-600 hover:text-primary">Contacto</a>
+                    </nav>
+                    
+                    <!-- Social Links - Desktop -->
+                    <div class="flex space-x-3">
+                        <a href="https://www.facebook.com/people/AE-crayolitas/61564435000122/" class="social-icon bg-blue-600 hover:bg-blue-700">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/apoyoescolar_crayolitas" class="social-icon bg-pink-600 hover:bg-pink-700">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/528110102514" class="social-icon bg-green-600 hover:bg-green-700">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-primary p-2" id="mobileMenuBtn">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="md:hidden mobile-menu bg-white border-t border-gray-100 shadow-lg" id="mobileMenu">
+                <div class="py-4 space-y-2">
+                    <a href="#inicio" class="block px-4 py-2 font-handlee text-primary font-medium">Inicio</a>
+                    <a href="#servicios" class="block px-4 py-2 font-handlee text-gray-600">Servicios</a>
+                    <a href="#nosotros" class="block px-4 py-2 font-handlee text-gray-600">Nosotros</a>
+                    <a href="#testimonios" class="block px-4 py-2 font-handlee text-gray-600">Testimonios</a>
+                    <a href="#contacto" class="block px-4 py-2 font-handlee text-gray-600">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section min-h-screen flex items-center pt-20">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left" data-aos="fade-right">
+                    <div class="inline-flex items-center bg-secondary/10 text-secondary px-4 py-2 rounded-full text-sm font-medium mb-6">
+                        <i class="fas fa-star mr-2"></i>
+                        ¡Inscripciones Abiertas 2025!
+                    </div>
+                    <h1 class="font-handlee text-4xl md:text-6xl font-bold text-primary mb-6 leading-tight">
+                        ¡La Mejor Manera de 
+                        <span class="text-secondary">Aprender!</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        ¿Buscas reforzar lo aprendido durante el año? Nuestras clases de apoyo, talleres dinámicos y campamentos de verano combinan diversión y aprendizaje para niños de 3 a 12 años.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contacto" class="btn-primary group">
+                            <i class="fas fa-calendar-check mr-2 group-hover:scale-110 transition-transform"></i>
+                            Agendar Cita
+                        </a>
+                        <a href="#servicios" class="btn-secondary">
+                            <i class="fas fa-info-circle mr-2"></i>
+                            Conoce Más
+                        </a>
+                    </div>
+                    <div class="mt-8 flex items-center justify-center lg:justify-start space-x-8 text-sm text-gray-500">
+                        <div class="flex items-center">
+                            <i class="fas fa-users text-primary mr-2"></i>
+                            <span>+100 Niños Felices</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-award text-secondary mr-2"></i>
+                            <span>Excelencia Educativa</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative" data-aos="fade-left">
+                    <div class="relative z-10">
+                        <img src="img/promo22.png" alt="Niños aprendiendo en Crayolitas" class="rounded-2xl shadow-2xl w-full max-w-lg mx-auto floating">
+                    </div>
+                    <div class="absolute -top-6 -right-6 w-24 h-24 bg-secondary/20 rounded-full blur-2xl"></div>
+                    <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-primary/20 rounded-full blur-2xl"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-gradient-to-r from-accent to-accent/90 text-white py-12">
+        <div class="container mx-auto px-4 text-center" data-aos="zoom-in">
+            <h2 class="font-handlee text-3xl md:text-4xl font-bold mb-4">¡VEN a la Clase de Valoración!</h2>
+            <p class="text-lg mb-6 max-w-2xl mx-auto">¡Es momento de descubrir el talento de tu peque! Agenda una clase de valoración gratuita y conoce nuestro espacio lleno de aprendizaje, juegos y desarrollo.</p>
+            <a href="#contacto" class="btn-white group">
+                <i class="fas fa-phone-alt mr-2 group-hover:rotate-12 transition-transform"></i>
+                Reserva tu cita ahora
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-handlee text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Apoyo Escolar Personalizado
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Programas diseñados especialmente para cada etapa del desarrollo de tu hijo
+                </p>
+            </div>
+
+            <!-- Age Groups -->
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="service-card group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-secondary text-5xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3 class="font-handlee text-2xl font-bold mb-4">Prekinder</h3>
+                    <p class="text-gray-600 mb-4">Estimulación temprana y desarrollo cognitivo para los más pequeños (3-4 años).</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Desarrollo motriz</li>
+                        <li>• Estimulación sensorial</li>
+                        <li>• Socialización</li>
+                    </ul>
+                </div>
+
+                <div class="service-card group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-accent text-5xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3 class="font-handlee text-2xl font-bold mb-4">Preescolar</h3>
+                    <p class="text-gray-600 mb-4">Preparación integral para el ingreso a la educación formal (4-6 años).</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Lectoescritura básica</li>
+                        <li>• Matemáticas tempranas</li>
+                        <li>• Habilidades sociales</li>
+                    </ul>
+                </div>
+
+                <div class="service-card group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-primary text-5xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="font-handlee text-2xl font-bold mb-4">Primaria</h3>
+                    <p class="text-gray-600 mb-4">Apoyo académico integral para estudiantes de primaria (6-12 años).</p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• Refuerzo académico</li>
+                        <li>• Técnicas de estudio</li>
+                        <li>• Preparación de exámenes</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Photo Gallery -->
+            <div class="mb-16" data-aos="fade-up">
+                <div class="ful-img" id="fulImgBox">
+                    <img src="" id="fulImg" alt="Vista ampliada">
+                    <button class="close-btn" onclick="closeImg()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div class="photo-gallery">
+                    <img src="img/promo23.png" onclick="openFulImg(this.src)" alt="Actividades educativas" class="gallery-item">
+                    <img src="img/promo24.png" onclick="openFulImg(this.src)" alt="Actividades educativas" class="gallery-item">
+                    <img src="img/promo25.png" onclick="openFulImg(this.src)" alt="Actividades educativas" class="gallery-item">
+                    <img src="img/trece.jpg" onclick="openFulImg(this.src)" alt="Actividades educativas" class="gallery-item">
+                    <img src="img/catorce.jpg" onclick="openFulImg(this.src)" alt="Actividades educativas" class="gallery-item">
+                    <img src="img/quince.jpg" onclick="openFulImg(this.src)" alt="Actividades educativas" class="gallery-item">
+                    <img src="img/dieciseis.jpg" onclick="openFulImg(this.src)" alt="Actividades educativas" class="gallery-item">
+                    <!--<img src="img/diez.jpg" onclick="openFulImg(this.src)" alt="Instalaciones Crayolitas" class="gallery-item">
+                    <img src="img/dos.jpg" onclick="openFulImg(this.src)" alt="Estudiantes en clase" class="gallery-item">-->
+                    <img src="img/nueve.jpg" onclick="openFulImg(this.src)" alt="Actividades educativas" class="gallery-item">
+                    <!--<img src="img/cuatro.jpg" onclick="openFulImg(this.src)" alt="Ambiente de aprendizaje" class="gallery-item">
+                    <img src="img/seis.jpg" onclick="openFulImg(this.src)" alt="Talleres creativos" class="gallery-item">
+                    <img src="img/siete.jpg" onclick="openFulImg(this.src)" alt="Apoyo personalizado" class="gallery-item">
+                    <img src="img/ocho.jpg" onclick="openFulImg(this.src)" alt="Metodología innovadora" class="gallery-item">-->
+                    <img src="img/once.jpg" onclick="openFulImg(this.src)" alt="Desarrollo integral" class="gallery-item">
+                    <img src="img/doce.jpg" onclick="openFulImg(this.src)" alt="Experiencia educativa" class="gallery-item">
+                </div>
+            </div>
+
+            <!-- Why Choose Us -->
+            <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12" data-aos="fade-up">
+                <h3 class="font-handlee text-3xl font-bold text-primary mb-8 text-center">¿Por qué Crayolitas funciona?</h3>
+                <p class="text-lg text-gray-600 mb-12 text-center max-w-3xl mx-auto">
+                    Combinamos educación, cariño y creatividad. Nuestros programas están diseñados para estimular mente y corazón.
+                </p>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-12 h-12 bg-secondary/20 rounded-xl flex items-center justify-center mb-4">
+                            <i class="fas fa-book-reader text-secondary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2">Lectoescritura divertida</h4>
+                        <p class="text-gray-600 text-sm">Métodos innovadores para aprender a leer y escribir jugando.</p>
+                    </div>
+
+                    <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-12 h-12 bg-accent/20 rounded-xl flex items-center justify-center mb-4">
+                            <i class="fas fa-comments text-accent text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2">Terapia del lenguaje</h4>
+                        <p class="text-gray-600 text-sm">Estimulación profesional para el desarrollo del habla.</p>
+                    </div>
+
+                    <div class="feature-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-12 h-12 bg-primary/20 rounded-xl flex items-center justify-center mb-4">
+                            <i class="fas fa-users text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2">Círculos de estudio</h4>
+                        <p class="text-gray-600 text-sm">Aprendizaje colaborativo en grupos pequeños.</p>
+                    </div>
+
+                    <div class="feature-item" data-aos="fade-up" data-aos-delay="400">
+                        <div class="w-12 h-12 bg-success/20 rounded-xl flex items-center justify-center mb-4">
+                            <i class="fas fa-calculator text-success text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2">Matemáticas entretenidas</h4>
+                        <p class="text-gray-600 text-sm">Enseñanza de matemáticas con métodos prácticos y divertidos.</p>
+                    </div>
+
+                    <div class="feature-item" data-aos="fade-up" data-aos-delay="500">
+                        <div class="w-12 h-12 bg-secondary/20 rounded-xl flex items-center justify-center mb-4">
+                            <i class="fas fa-clipboard-check text-secondary text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2">Apoyo en tareas</h4>
+                        <p class="text-gray-600 text-sm">Asesoría personalizada para cumplir con las tareas escolares.</p>
+                    </div>
+
+                    <div class="feature-item" data-aos="fade-up" data-aos-delay="600">
+                        <div class="w-12 h-12 bg-accent/20 rounded-xl flex items-center justify-center mb-4">
+                            <i class="fas fa-palette text-accent text-xl"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2">Talleres recreativos</h4>
+                        <p class="text-gray-600 text-sm">Actividades temáticas que complementan la educación formal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="nosotros" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-handlee text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Somos Team Crayolitas
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Profesionales comprometidas con la excelencia educativa
+                </p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl shadow-xl overflow-hidden" data-aos="fade-up">
+                    <div class="p-8 md:p-12">
+                        <div class="text-center mb-8">
+                            <div class="w-24 h-24 bg-gradient-to-br from-primary to-primary/80 rounded-full mx-auto mb-6 flex items-center justify-center">
+                                <i class="fas fa-chalkboard-teacher text-white text-3xl"></i>
+                            </div>
+                            <h3 class="font-handlee text-2xl md:text-3xl font-bold text-primary mb-4">
+                                Nuestro Equipo Profesional
+                            </h3>
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <div class="bg-white/60 rounded-xl p-6">
+                                <h4 class="font-bold text-lg text-primary mb-2">Lic. Angélica Yareli Reyes Martínez</h4>
+                                <p class="text-gray-600">Directora Académica y Especialista en Educación Temprana</p>
+                            </div>
+                            
+                            <div class="bg-white/60 rounded-xl p-6">
+                                <h4 class="font-bold text-lg text-primary mb-2">Lic. Sandra Bravo Lara</h4>
+                                <p class="text-gray-600">Pedagógica y Especialista en Terapia del Lenguaje</p>
+                            </div>
+                            
+                            <div class="bg-white/60 rounded-xl p-6">
+                                <h4 class="font-bold text-lg text-primary mb-2">Lic. Teresa de Jesús Gutiérrez Enríquez</h4>
+                                <p class="text-gray-600">Psicopedagoga y Especialista en Desarrollo Cognitivo</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 p-6 bg-white rounded-xl">
+                            <p class="text-gray-700 text-center leading-relaxed">
+                                <strong>Nuestro compromiso:</strong> Profesionales especializadas en métodos de enseñanza innovadores 
+                                que combinan el aprendizaje con la diversión, creando ambientes seguros y estimulantes 
+                                para el crecimiento integral de cada niño.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonios" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-handlee text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Lo que dicen Papá y Mamá
+                </h2>
+                <p class="text-lg text-gray-600">Testimonios reales de familias satisfechas</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-handlee font-bold">Papá Edy</h4>
+                            <div class="flex text-secondary text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"El personal es muy amable, paciente y muy profesional. Se nota el cariño y dedicación con la que trabajan. ¡Altamente Recomendado!"</p>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-handlee font-bold">Mamá Sylvia</h4>
+                            <div class="flex text-secondary text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Excelente atención por parte de las maestras. Mi hijo ha mejorado mucho en sus calificaciones."</p>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-handlee font-bold">Mamá Valeria</h4>
+                            <div class="flex text-secondary text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Excelente atención, trato y enseñanza para los niños. Un ambiente muy acogedor."</p>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-success rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-handlee font-bold">Mamá Alondra</h4>
+                            <div class="flex text-secondary text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Excelente servicio y atención a los niños. Cuentan con gran experiencia para brindar el apoyo que cada uno requiere."</p>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-handlee font-bold">Papá Raúl</h4>
+                            <div class="flex text-secondary text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"La metodología es excelente. Mi hija ahora disfruta estudiar y hacer tareas."</p>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-handlee font-bold">Mamá Mary</h4>
+                            <div class="flex text-secondary text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Sinceramente el mejor lugar de apoyo escolar, emocional y conductual. Las maestras están muy bien capacitadas."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-handlee text-3xl md:text-4xl font-bold text-primary mb-4">
+                    ¿Listo para comenzar?
+                </h2>
+                <p class="text-lg text-gray-600">Contáctanos y agenda tu clase de valoración gratuita</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <!-- Contact Info -->
+                <div data-aos="fade-right">
+                    <div class="bg-gradient-to-br from-primary/5 to-blue-50 rounded-2xl p-8 h-full">
+                        <h3 class="font-handlee text-2xl font-bold text-primary mb-8">Información de Contacto</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="contact-item">
+                                <div class="contact-icon bg-primary">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Dirección</h4>
+                                    <p class="text-gray-600">Jerónimo Treviño #117<br>Unidad Reforma, Guadalupe NL</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon bg-secondary">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Teléfonos</h4>
+                                    <p class="text-gray-600">
+                                        Cel: <a href="tel:8110102514" class="text-primary hover:underline">81 10 10 25 14</a><br>
+                                        Oficina: <a href="tel:8147674667" class="text-primary hover:underline">81 47 67 46 67</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon bg-accent">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Correo Electrónico</h4>
+                                    <p class="text-gray-600">
+                                        <a href="mailto:crayolitas.ae.ayrm@gmail.com" class="text-primary hover:underline">
+                                            crayolitas.ae.ayrm@gmail.com
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon bg-success">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Horarios</h4>
+                                    <p class="text-gray-600">
+                                        Lun - Vie: 8:00 AM - 7:00 PM<br>
+                                        Sáb: 9:00 AM - 2:00 PM
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Map -->
+                        <div class="mt-8 rounded-xl overflow-hidden shadow-lg">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3596.100783816511!2d-100.13646422485918!3d25.667953612473006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8662c266f800bb17%3A0xa2b3d7b98f9a4ad4!2sJer%C3%B3nimo%20Trevi%C3%B1o%20117%2C%20Unidad%20Reforma%2C%2067196%20Guadalupe%2C%20N.L.!5e0!3m2!1ses!2smx!4v1754337934603!5m2!1ses!2smx" 
+                                width="100%" 
+                                height="200" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+
+                        <!-- Social Links -->
+                        <div class="flex space-x-4 mt-8">
+                            <a href="https://www.facebook.com/people/AE-crayolitas/61564435000122/" class="social-icon bg-blue-600 hover:bg-blue-700">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.instagram.com/apoyoescolar_crayolitas" class="social-icon bg-pink-600 hover:bg-pink-700">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/528110102514" class="social-icon bg-green-600 hover:bg-green-700">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div data-aos="fade-left">
+                    <div class="bg-white border border-gray-100 rounded-2xl shadow-xl p-8">
+                        <h3 class="font-handlee text-2xl font-bold text-primary mb-6">Envíanos un Mensaje</h3>
+                        <form action="https://formsubmit.co/crayolitas.ae.ayrm@gmail.com" method="POST" class="space-y-6">
+                            <input type="hidden" name="_subject" value="Nuevo mensaje desde Crayolitas Web">
+                            <input type="hidden" name="_captcha" value="false">
+                            
+                            <div class="form-group">
+                                <label for="name" class="form-label">Nombre</label>
+                                <input type="text" name="name" id="name" required class="form-input">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Correo Electronico</label>
+                                <input type="email" name="email" id="email" class="form-input">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Teléfono *</label>
+                                <input type="tel" name="phone" id="phone" required class="form-input">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="age" class="form-label">Edad del niño/a</label>
+                                <select name="age" id="age" class="form-input">
+                                    <option value="">Selecciona una edad</option>
+                                    <option value="3-4 años">3-4 años (Prekinder)</option>
+                                    <option value="4-6 años">4-6 años (Preescolar)</option>
+                                    <option value="6-9 años">6-9 años (Primaria Baja)</option>
+                                    <option value="9-12 años">9-12 años (Primaria Alta)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service" class="form-label">Servicio de Interés</label>
+                                <select name="service" id="service" class="form-input">
+                                    <option value="">Selecciona un servicio</option>
+                                    <option value="Apoyo académico">Apoyo académico general</option>
+                                    <option value="Lectoescritura">Lectoescritura</option>
+                                    <option value="Matemáticas">Matemáticas</option>
+                                    <option value="Terapia del lenguaje">Terapia del lenguaje</option>
+                                    <option value="Talleres recreativos">Talleres recreativos</option>
+                                    <option value="Clase de valoración">Clase de valoración</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Mensaje</label>
+                                <textarea name="message" id="message" rows="4" class="form-input" placeholder="Cuéntanos cómo podemos ayudar a tu hijo/a..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-primary w-full group">
+                                <i class="fas fa-paper-plane mr-2 group-hover:translate-x-1 transition-transform"></i>
+                                Enviar Mensaje
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center mb-4">
+                        <img src="img/logoaec.jpg" alt="Crayolitas Logo" class="h-12 w-12 rounded-full mr-3">
+                        <div>
+                            <h3 class="font-handlee text-2xl font-bold">Crayolitas</h3>
+                            <p class="text-blue-300 text-sm">Apoyo Escolar Personalizado</p>
+                        </div>
+                    </div>
+                    <p class="text-blue-100 text-sm leading-relaxed">
+                        Especialistas en educación temprana y apoyo escolar. 
+                        Creando futuros brillantes desde 2020.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-handlee font-bold text-lg mb-4">Enlaces Rápidos</h4>
+                    <nav class="space-y-2">
+                        <a href="#inicio" class="block text-blue-100 hover:text-white transition-colors">Inicio</a>
+                        <a href="#servicios" class="block text-blue-100 hover:text-white transition-colors">Servicios</a>
+                        <a href="#nosotros" class="block text-blue-100 hover:text-white transition-colors">Nosotros</a>
+                        <a href="#testimonios" class="block text-blue-100 hover:text-white transition-colors">Testimonios</a>
+                        <a href="#contacto" class="block text-blue-100 hover:text-white transition-colors">Contacto</a>
+                    </nav>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-handlee font-bold text-lg mb-4">Contacto</h4>
+                    <div class="space-y-2 text-blue-100 text-sm">
+                        <p><i class="fas fa-map-marker-alt mr-2"></i>Jerónimo Treviño #117, Guadalupe NL</p>
+                        <p><i class="fas fa-phone-alt mr-2"></i>81 10 10 25 14</p>
+                        <p><i class="fas fa-envelope mr-2"></i>crayolitas.ae.ayrm@gmail.com</p>
+                    </div>
+                    
+                    <div class="flex space-x-3 mt-4">
+                        <a href="https://www.facebook.com/people/AE-crayolitas/61564435000122/" class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                            <i class="fab fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="https://www.instagram.com/apoyoescolar_crayolitas" class="w-8 h-8 bg-pink-600 rounded-full flex items-center justify-center hover:bg-pink-700 transition-colors">
+                            <i class="fab fa-instagram text-sm"></i>
+                        </a>
+                        <a href="https://wa.me/528110102514" class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center hover:bg-green-700 transition-colors">
+                            <i class="fab fa-whatsapp text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-blue-800 pt-6 text-center">
+                <p class="text-blue-300 text-sm">
+                    &copy; 2025 Crayolitas - Todos los derechos reservados. 
+                    <span class="mx-2">•</span>
+                    Creado con <i class="fas fa-heart text-accent"></i> para el futuro de tus hijos
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="css/script.js"></script>
+</body>
+</html>
